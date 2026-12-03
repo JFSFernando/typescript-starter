@@ -6,6 +6,7 @@ export class AppController {
   constructor(private readonly appService: AppService) {}
 
   @Get()
+  // Decorator NesteJS para metodo HTTP
   getHello(): string {
     return this.appService.getHello();
   }
